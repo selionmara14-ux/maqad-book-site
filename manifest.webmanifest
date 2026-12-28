@@ -1,0 +1,32 @@
+{
+  "name": "مقعد يتسع لقلبين",
+  "short_name": "مقعد يتسع لقلبين",
+  "description": "حكاية «مقعد يتسع لقلبين» لمروة حمدي: مقعد خشبي بجوار نافذة في مكتبة قديمة، وصداقة بين سلمى وليان.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0B0E22",
+  "background_color": "#0B0E22",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" width="480" height="380">
+  <defs>
+    <linearGradient id="nbBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A2049"/>
+      <stop offset="1" stop-color="#0D1129"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#35588A"/>
+      <stop offset="1" stop-color="#223A5E"/>
+    </linearGradient>
+    <linearGradient id="pen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9A07F"/>
+      <stop offset="1" stop-color="#C9805F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="380" rx="24" fill="url(#nbBg)"/>
+
+  <ellipse cx="230" cy="330" rx="150" ry="16" fill="#000000" opacity="0.28"/>
+
+  <g transform="rotate(-7 230 205)">
+    <rect x="112" y="82" width="226" height="252" rx="12" fill="#1B2E49"/>
+    <rect x="122" y="90" width="206" height="236" rx="10" fill="url(#cover)"/>
+    <rect x="122" y="90" width="22" height="236" rx="10" fill="#1E3352"/>
+    <rect x="140" y="90" width="4" height="236" fill="#F3EEE5" opacity="0.14"/>
+
+    <g fill="#DCE3F0">
+      <path d="M226 128l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" opacity="0.9"/>
+      <path d="M282 168l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" opacity="0.75"/>
+      <path d="M196 210l2.6 7 7 2.6-7 2.6-2.6 7-2.6-7-7-2.6 7-2.6z" opacity="0.65"/>
+      <path d="M262 246l3.4 9 9 3.4-9 3.4-3.4 9-3.4-9-9-3.4 9-3.4z" opacity="0.55"/>
+      <circle cx="304" cy="128" r="2.6" opacity="0.6"/>
+      <circle cx="176" cy="164" r="2" opacity="0.5"/>
+      <circle cx="238" cy="292" r="2.4" opacity="0.5"/>
+    </g>
+
+    <rect x="150" y="286" width="150" height="3" rx="1.5" fill="#F3EEE5" opacity="0.25"/>
+  </g>
+
+  <g transform="rotate(24 360 250)">
+    <rect x="352" y="150" width="15" height="118" rx="7" fill="url(#pen)"/>
+    <path d="M352 268h15l-7.5 22z" fill="#F3EEE5" opacity="0.85"/>
+    <path d="M357 278h5l-2.5 8z" fill="#121734"/>
+    <rect x="352" y="150" width="15" height="12" rx="6" fill="#C9805F"/>
+  </g>
+
+</svg>

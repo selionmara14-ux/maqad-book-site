@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B2150"/>
+      <stop offset="1" stop-color="#0C1027"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B3470"/>
+      <stop offset="1" stop-color="#111739"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7B5158"/>
+      <stop offset="1" stop-color="#432E3E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F5B983" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F5B983" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F3EEE5" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#F3EEE5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="680" rx="28" fill="url(#wall)"/>
+
+  <path d="M110 470V250a190 190 0 0 1 380 0v220z" fill="url(#sky)"/>
+
+  <circle cx="410" cy="150" r="66" fill="url(#moonGlow)"/>
+  <circle cx="410" cy="150" r="26" fill="#F3EEE5" opacity="0.92"/>
+
+  <g fill="#F3EEE5">
+    <circle cx="196" cy="128" r="3" opacity="0.85"/>
+    <circle cx="250" cy="96" r="2" opacity="0.6"/>
+    <circle cx="300" cy="150" r="2.4" opacity="0.7"/>
+    <circle cx="170" cy="212" r="2.2" opacity="0.55"/>
+    <circle cx="240" cy="200" r="1.8" opacity="0.5"/>
+    <circle cx="352" cy="220" r="2.6" opacity="0.65"/>
+    <circle cx="440" cy="250" r="2" opacity="0.5"/>
+    <circle cx="468" cy="196" r="2.2" opacity="0.55"/>
+  </g>
+
+  <path d="M300 60v410" stroke="#F3EEE5" stroke-opacity="0.35" stroke-width="4"/>
+  <path d="M110 316h380" stroke="#F3EEE5" stroke-opacity="0.35" stroke-width="4"/>
+  <path d="M110 470V250a190 190 0 0 1 380 0v220z" fill="none" stroke="#F3EEE5" stroke-opacity="0.55" stroke-width="6"/>
+
+  <rect x="88" y="468" width="424" height="18" rx="6" fill="#3A3157"/>
+  <rect x="88" y="468" width="424" height="6" rx="3" fill="#564578" opacity="0.7"/>
+
+  <circle cx="178" cy="440" r="78" fill="url(#glow)"/>
+
+  <path d="M166 414a12 12 0 0 1 24 0" fill="none" stroke="#C9805F" stroke-width="3" stroke-linecap="round"/>
+  <rect x="156" y="413" width="44" height="7" rx="3" fill="#C9805F"/>
+  <rect x="160" y="420" width="36" height="42" rx="4" fill="#F0BE8A" opacity="0.9"/>
+  <circle cx="178" cy="441" r="7" fill="#FFF1DA"/>
+  <rect x="156" y="461" width="44" height="8" rx="3" fill="#C9805F"/>
+
+  <rect x="158" y="516" width="284" height="12" rx="5" fill="url(#wood)"/>
+  <rect x="158" y="546" width="284" height="9" rx="4" fill="url(#wood)" opacity="0.92"/>
+  <rect x="172" y="528" width="10" height="70" rx="4" fill="#5A3B49"/>
+  <rect x="418" y="528" width="10" height="70" rx="4" fill="#5A3B49"/>
+  <rect x="148" y="596" width="304" height="20" rx="6" fill="url(#wood)"/>
+  <rect x="164" y="616" width="16" height="46" rx="5" fill="#3B2A3A"/>
+  <rect x="420" y="616" width="16" height="46" rx="5" fill="#3B2A3A"/>
+
+  <rect x="368" y="577" width="56" height="9" rx="3" fill="#2E4C77"/>
+  <rect x="376" y="586" width="46" height="9" rx="3" fill="#E2906C"/>
+
+  <ellipse cx="300" cy="666" rx="176" ry="10" fill="#000000" opacity="0.28"/>
+</svg>
